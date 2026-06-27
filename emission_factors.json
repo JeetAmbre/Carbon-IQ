@@ -1,0 +1,17 @@
+{
+    "scope1": {
+        "diesel": 2.68,
+        "petrol": 2.31,
+        "lpg": 2.98
+    },
+
+    "scope2": {
+        "electricity": 0.716
+    },
+
+    "scope3": {
+        "flight": 0.146,
+        "train": 0.035,
+        "waste": 0.57
+    }
+}

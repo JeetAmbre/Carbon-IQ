@@ -1,0 +1,20 @@
+{
+  "Scope 1": [
+    "Switch to electric vehicles.",
+    "Reduce diesel consumption.",
+    "Improve fuel efficiency",
+    "Maintain combustion equipment regularly."
+  ],
+  "Scope 2": [
+    "Install rooftop solar panels.",
+    "Upgrade to LED lighting.",
+    "Purchase renewable electricity.",
+    "Conduct an energy audit"
+  ],
+  "Scope 3": [
+    "Reduce business travel.",
+    "Encourage virtual meetings.",
+    "Work with suppliers to reduce emissions.",
+    "Improve waste segregation"
+  ]
+}
